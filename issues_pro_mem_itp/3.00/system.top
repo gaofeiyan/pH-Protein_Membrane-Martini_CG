@@ -1,0 +1,27 @@
+#define pH3.00
+
+#include "../martini_v300/martini_v3.0.0.itp"; the particle definitions should be included first
+#include "../force_fields/martini.itp"
+#include "../martini_v3.0.0_ffbonded_v2.itp" ; the general lipid bonded definitions should be included before the specific lipid topologies
+#include "../force_fields/molecules.itp"
+#include "../molecule_0.itp"
+#include "../martini_v3.0.0_phospholipids_PC_v2.itp"
+#include "../martini_v300/martini_v3.0.0_solvents_v1.itp"
+#include "../martini_v300/martini_v3.0.0_ions_v1.itp"
+
+
+
+[ system ]
+; name
+Protein in INSANE! Membrane UpperLeaflet>DPPC=1 LowerLeaflet>DPPC=1
+
+
+[ molecules ]
+; name  number
+molecule_0          1
+DPPC            42
+DPPC            45
+W              1597
+NA              25
+H+	       1774
+

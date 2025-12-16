@@ -1,0 +1,36 @@
+;;;;;; WATER (WNA)
+
+[ moleculetype ]
+; molname  	nrexcl
+  WNA 	    	1
+
+[ atoms ]
+;id 	type 	resnr 	residu 	atom 	cgnr 	charge
+ 1 	WNT  	1 	WNA  	WN 	1        0.00
+ 2      DW      1       WNA     DN      1       -1.0
+
+#ifndef FLEXIBLE
+
+[ constraints ]
+1   2    1    0.166
+
+#else
+
+[ bonds ]
+1  2   1   0.166  10000
+
+#endif
+
+;;; Proton bead (POS)
+ 
+[ moleculetype ]
+; molname nrexcl
+  H+     1
+
+[ atoms ]
+1     POS    1     H+    POS     1     +1.0
+
+
+
+
+

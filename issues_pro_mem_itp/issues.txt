@@ -1,0 +1,9 @@
+When I ./run.sh, there were error:
+
+Fatal error:
+number of coordinates in coordinate file (../../start.gro, 8742)
+             does not match topology (../system.top, 6791)
+
+and I searched the gro file, found "SC1"s and their "D" in start.gro file. GLU probably were not defined in molecule_0.itp file? I compare with the example file, PPA and its Protonization were defined in forcefield/molecule.itp, but the protein residues' not.
+
+So, please how to solve this error? Is there some tools to transfer or itp file to cite?

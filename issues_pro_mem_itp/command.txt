@@ -1,0 +1,9 @@
+# follow tutorials(https://cgmartini.nl/docs/tutorials/Martini3/ProteinsIIa/) to setup CG model using mypdb(model_01.pdb-->molecule_0_cg.pdb) and finish gromacs simulations to generate dynamic.gro file.
+
+#  to sour SC1 in GLU and Water
+martini_sour conv_coords -f dynamic.gro -sel "name SC1" -bead acid -sel "name W" -bead water -o start.gro
+# to generate pH files
+martini_sour titrate -pH 3:8:0.5 -mdp min.mdp -mdp eq.mdp -mdp NpT.mdp -p system.top -c start.gro -o run.sh
+# run
+chmod +x run.sh
+./run.sh
